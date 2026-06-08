@@ -1,0 +1,233 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>- NGO Awareness</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f7f6;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#0b6e4f;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+nav{
+    background:#084c3a;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+section{
+    padding:50px 10%;
+}
+
+h2{
+    color:#0b6e4f;
+    margin-bottom:20px;
+}
+
+.projects{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    width:320px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:15px;
+}
+
+.impact{
+    background:#eaf7f2;
+    text-align:center;
+}
+
+.impact ul{
+    list-style:none;
+    font-size:18px;
+}
+
+.cta{
+    text-align:center;
+    background:#0b6e4f;
+    color:white;
+    padding:60px 20px;
+}
+
+.cta button{
+    background:white;
+    color:#0b6e4f;
+    border:none;
+    padding:12px 25px;
+    font-size:18px;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:15px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>InAmigos Foundation</h1>
+    <p>Uniting Minds for Change</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#impact">Impact</a>
+    <a href="#join">Join Us</a>
+</nav>
+
+<section id="about">
+    <h2>About InAmigos Foundation</h2>
+    <p>
+        InAmigos Foundation is a Section 8 registered non-profit organization
+        founded on 23 September 2020 by Mr. Govind Shukla. The organization
+        works across India to improve lives through education, food support,
+        women empowerment, environmental sustainability, animal welfare,
+        and skill development. The foundation is 80G & 12A certified,
+        CSR-1 registered, NITI Aayog registered, and ISO 9001:2015 certified.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>Our Ongoing Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" alt="Education">
+            <div class="card-content">
+                <h3>BachpanShala</h3>
+                <p>Providing education, digital literacy and learning support to underprivileged children.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c" alt="Food Distribution">
+            <div class="card-content">
+                <h3>SEVA</h3>
+                <p>Food, clothing and essential support for needy communities.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b" alt="Animal Welfare">
+            <div class="card-content">
+                <h3>JEEV</h3>
+                <p>Animal welfare initiative feeding and caring for stray animals.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216" alt="Women Empowerment">
+            <div class="card-content">
+                <h3>UDAAN</h3>
+                <p>Empowering women through skill development, self-help groups and awareness programs.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Environment">
+            <div class="card-content">
+                <h3>PRAKRITI</h3>
+                <p>Tree plantation, environmental awareness and sustainable development activities.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Skill Development">
+            <div class="card-content">
+                <h3>VIKAS</h3>
+                <p>Internships, employment support and skill development opportunities for youth.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="impact" class="impact">
+    <h2>Our Social Impact</h2>
+
+    <ul>
+        <li>🍲 50,000+ Meals Distributed</li>
+        <li>📚 Educational Support for Underprivileged Children</li>
+        <li>🐾 50+ Stray Animals Fed Daily</li>
+        <li>🌳 20,000+ Trees Planted</li>
+        <li>👩 900+ Women Empowered</li>
+        <li>🎓 30,000+ Interns Trained Through Skill Programs</li>
+    </ul>
+</section>
+
+<section id="join" class="cta">
+    <h2>Become a Part of the Change</h2>
+    <p>
+        Your support can help transform lives through education,
+        empowerment, sustainability and community development.
+    </p>
+
+    <button>Become a Volunteer</button>
+    <button>Donate Now</button>
+</section>
+
+<footer>
+    <p>
+        InAmigos Foundation | Uniting Minds for Change<br>
+        Website: www.inamigosfoundation.org.in
+    </p>
+</footer>
+
+</body>
+</html>
+```
